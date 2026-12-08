@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spice Derby — Cengkeh FC vs Pala FC</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1420;
+    height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  #game {
+    width: min(1280px, 98vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    border-radius: 10px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    background: #2fae4e;
+    cursor: crosshair;
+  }
+  #help {
+    color: #c8d2e0;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+  }
+  #help b { color: #ffd23f; }
+  #mute-note { color: #7e8ea3; font-size: 12px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="help">
+  <b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint (drains stamina) &nbsp;·&nbsp; <b>hold Space</b> charge a shot &nbsp;·&nbsp; <b>X</b> or <b>Click</b> pass &nbsp;·&nbsp; <b>R</b> rematch at full time
+</div>
+<div id="mute-note">Sound on (M to mute)</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
